@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="preloader" role="dialog" aria-modal="true" aria-labelledby="preloader-title">
+  <div class="preloader-center">
+    <div class="preloader-logo-wrap">
+      <img src="img/logo.png" alt="Logo" class="preloader-logo">
+    </div>
+    <h2 id="preloader-title" class="preloader-title">
+      Qual personagem do mundo de Harry Potter você seria?
+    </h2>
+    <button id="preloaderStartBtn" class="magic-btn">Começar o quiz!</button>
+  </div>
+</div>
+
+<div id="flash"></div>
+<div id="raioFlash"></div>
+
+<div class="container">
+  <img id="dobby" src="img/dobby.png" alt="Dobby">
+</div>
+
+<div id="magic-elements">
+  <img src="img/pomo.webp" class="magic-item" id="pomo1">
+  <img src="img/bruxo.png" class="magic-item" id="bruxo1">
+  <img src="img/nuvem.png" class="magic-item" id="nuvem1">
+  <img src="img/dementador.webp" class="magic-item" id="dementador1">
+
+  <img src="img/pomo.webp" class="magic-item" id="pomo2">
+  <img src="img/bruxo.png" class="magic-item" id="bruxo2">
+  <img src="img/nuvem.png" class="magic-item" id="nuvem2">
+  <img src="img/dementador.webp" class="magic-item" id="dementador2">
+
+  <img src="img/pomo.webp" class="magic-item" id="pomo3">
+  <img src="img/bruxo.png" class="magic-item" id="bruxo3">
+  <img src="img/nuvem.png" class="magic-item" id="nuvem3">
+  <img src="img/dementador.webp" class="magic-item" id="dementador3">
+</div>
+
+<div id="app">
+  <canvas id="particles"></canvas>
+  <div class="quiz-container">
+    <section id="intro">
+      <h1 class="harry-title">Bem-vindo a Hogwarts</h1>
+      <p>Descubra qual personagem do mundo de Harry Potter mais combina com você!</p>
+      <button id="startBtn" class="magic-btn">Começar o Quiz</button>
+    </section>
+
+    <div id="sortingHat" class="hidden">
+      <div class="hat-wrap">
+        <img src="img/chapeu.png" alt="Chapéu Seletor" class="hat-img">
+        <span class="hat-mouth" aria-hidden="true"></span>
+        <div class="hat-bubble">
+          <img src="img/balao.png" alt="" class="bubble-img" aria-hidden="true">
+          <p id="hatLine"></p>
+        </div>
+      </div>
+    </div>
+
+    <section id="quiz" class="hidden">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <h2 id="question"></h2>
+      <div id="options"></div>
+      <button id="nextBtn" class="magic-btn disabled" disabled>Próxima</button>
+    </section>
+
+    <section id="result" class="hidden">
+      <h2>Você seria...</h2>
+      <img id="resultImg" alt="Personagem">
+      <h3 id="resultName"></h3>
+      <p id="resultDesc"></p>
+      <p id="resultScore"></p>
+      <button id="restartBtn" class="magic-btn">Recomeçar</button>
+    </section>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
